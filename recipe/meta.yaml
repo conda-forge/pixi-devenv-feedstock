@@ -1,5 +1,5 @@
 {% set name = "pixi-devenv" %}
-{% set version = "1.1.0" %}
+{% set version = "2.0.0" %}
 {% set python_min = "3.13" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/esss/pixi-devenv/archive/{{ version }}.tar.gz
-  sha256: 9dbfe412c59eedb21f32c90fbfe1a05edc855e89b3cf396b96ef607694033f5a
+  sha256: a8677d234a662d36e2f63c42663f755d7979eb9053fc89ea3b88ab1b088cb240
 
 build:
   entry_points:
